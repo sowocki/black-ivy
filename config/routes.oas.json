@@ -30,6 +30,29 @@
         },
         "operationId": "4793e3e4-5af3-4fe0-a778-a82525c688cd"
       }
+    },
+    "/todos": {
+      "x-zuplo-path": {
+        "pathMode": "open-api"
+      },
+      "get": {
+        "summary": "Get All Todos",
+        "description": "",
+        "x-zuplo-route": {
+          "corsPolicy": "none",
+          "handler": {
+            "export": "urlForwardHandler",
+            "module": "$import(@zuplo/runtime)",
+            "options": {
+              "baseUrl": "https://echo.zuplo.io"
+            }
+          },
+          "policies": {
+            "inbound": []
+          }
+        },
+        "operationId": "23e01465-aa4e-47d1-bb18-0f83f22d67e3"
+      }
     }
   }
 }
